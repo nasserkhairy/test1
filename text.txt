@@ -1,0 +1,40 @@
+HTML ->  
+hpertext  -> text with linkes 
+markup -> tags 
+language -> descr. 
+- Not case Sens. 
+- Browser Dependent Lang 
+- render -> human readable 
+- parsing  -> up to down 
+
+Tags = Markup 
+start tag    *content*    end tag 
+
+<P id= "para1" >    paragraph 1  </p> 
+<p id= ""para2  >    paragraph 2  </p> 
+<p name="para3" >    paragraph 3  </p> 
+
+attribute 
+
+key = "string"
+key = 'string'
+
+XHTML -XML
+
+self closing tag -> tag has no content 
+
+Display ->  Block(100% width) - Inline 
+
+SEO ->search engine opt. 
+
+tag Category 
+
+1 - text -> p 
+
+2 - images 
+
+3 - linkes 
+
+4 - tables 
+
+5 - froms
